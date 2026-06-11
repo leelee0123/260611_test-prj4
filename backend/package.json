@@ -1,0 +1,19 @@
+{
+  "name": "broadcast-video-analysis-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "방송 영상 아카이브 & 검수 시스템 — 백엔드 (Express + SQLite + FFmpeg + OpenAI)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.77.0",
+    "p-limit": "^6.2.0"
+  }
+}

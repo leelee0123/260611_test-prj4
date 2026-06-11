@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.local
+
+# build output
+frontend/dist/
+
+# runtime storage (uploads, db, generated outputs)
+storage/
+
+# large test video fixtures (not part of the deliverable)
+samples/
+
+# remotion cache
+**/.remotion/
+
+# gstack / tooling
+.gstack/
+.playwright-mcp/
+
+# OS
+Thumbs.db
+.DS_Store

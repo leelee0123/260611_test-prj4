@@ -1,0 +1,40 @@
+/* 방송 영상 분석 시스템 — 인트로 디자인 토큰 (앱과 동일 팔레트) */
+export const C = {
+  bg0: "oklch(0.155 0.012 250)",
+  bg1: "oklch(0.185 0.012 250)",
+  bg2: "oklch(0.215 0.012 250)",
+  bgInset: "oklch(0.135 0.012 250)",
+  line: "oklch(0.305 0.012 255)",
+  lineSoft: "oklch(0.255 0.012 255)",
+  tx0: "oklch(0.96 0.004 250)",
+  tx1: "oklch(0.80 0.006 250)",
+  tx2: "oklch(0.64 0.010 250)",
+  tx3: "oklch(0.50 0.012 250)",
+  accent: "oklch(0.74 0.13 222)",
+  inkOnAccent: "oklch(0.16 0.02 250)",
+  modTech: "oklch(0.74 0.12 215)",
+  modCap: "oklch(0.72 0.12 285)",
+  modBlock: "oklch(0.72 0.14 350)",
+  modSearch: "oklch(0.74 0.11 168)",
+  sev: [
+    "oklch(0.74 0.14 152)",
+    "oklch(0.80 0.13 120)",
+    "oklch(0.83 0.13 92)",
+    "oklch(0.74 0.16 56)",
+    "oklch(0.63 0.20 26)",
+  ],
+  ok: "oklch(0.76 0.13 152)",
+  fontUI: "'Pretendard Variable', Pretendard, -apple-system, system-ui, sans-serif",
+  fontMono: "'JetBrains Mono', ui-monospace, monospace",
+};
+
+export const ICON = {
+  film: "M4 4h16v16H4zM4 9h16M4 15h16M9 4v16M15 4v16",
+  wave: "M3 12h2l2-6 3 12 3-9 2 5 2-2h4",
+  caption: "M4 5h16v14H4zM7 10h4M7 14h6M14 10h3",
+  shield: "M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z",
+  search: "M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4-4",
+  check: "M5 12l4 4L19 6",
+  upload: "M12 16V4M12 4l-4 4M12 4l4 4M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2",
+  layers: "M12 3l9 5-9 5-9-5zM3 13l9 5 9-5",
+};
